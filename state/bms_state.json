@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "50 show(s) at 4 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -19,7 +19,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "508.34",
-    "status": "0",
+    "status": "1",
     "time": "03:50 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
@@ -28,7 +28,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "508.34",
-    "status": "0",
+    "status": "1",
     "time": "10:25 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
@@ -46,7 +46,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "2",
     "time": "12:55 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
@@ -1213,6 +1213,6 @@
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": ""
 }
