@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "29 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
+ "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
  "event_code": "ET00526290",
  "movie": "Dune: Part Three",
  "state": {
@@ -538,6 +538,6 @@
    }
   }
  },
- "status": "open",
+ "status": "blocked",
  "theatre": ""
 }
