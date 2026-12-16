@@ -54,6 +54,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_EMAIL_TOKEN: ${{ secrets.NTFY_EMAIL_TOKEN }}
         run: uv run --no-dev bms-check --browser
 
       - name: Check Dune Part Three
@@ -63,6 +64,7 @@ jobs:
           BMS_CITY: coimbatore
           BMS_STATE_FILE: state/dune_part_three.json
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_EMAIL_TOKEN: ${{ secrets.NTFY_EMAIL_TOKEN }}
         run: uv run --no-dev bms-check --browser
 
       - name: Save state
