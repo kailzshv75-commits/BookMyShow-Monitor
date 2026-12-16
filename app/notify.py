@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 from typing import Any
 
 import httpx
@@ -79,6 +80,16 @@ async def ntfy(title: str, body: str, url: str = "", settings: dict[str, str] | 
         msg["click"] = url
         msg["actions"] = [{"action": "view", "label": "Book now", "url": url}]
     async with httpx.AsyncClient(timeout=15) as c:
+        token = os.getenv("NTFY_EMAIL_TOKEN", "").strip()
+        if token and server == "https://ntfy.sh":
+            try:
+                combined = await c.post(server, json={**msg, "email": "yes"},
+                                        headers={"Authorization": f"Bearer {token}"})
+                if combined.is_success:
+                    return True, "push and email request accepted"
+                print(f"Email request returned HTTP {combined.status_code}, retrying push only")
+            except httpx.HTTPError:
+                print("Email request failed, retrying push only")
         r = await c.post(server, json=msg)
     return r.status_code < 300, "sent" if r.status_code < 300 else r.text[:300]
 
