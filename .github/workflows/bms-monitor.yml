@@ -56,7 +56,17 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: uv run --no-dev bms-check --browser
 
+      - name: Check Dune Part Three
+        if: ${{ !cancelled() }}
+        env:
+          BMS_MOVIE: https://in.bookmyshow.com/movies/coimbatore/dune-part-three/ET00526290
+          BMS_CITY: coimbatore
+          BMS_STATE_FILE: state/dune_part_three.json
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: uv run --no-dev bms-check --browser
+
       - name: Save state
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
