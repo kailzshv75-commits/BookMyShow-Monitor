@@ -1,9 +1,1245 @@
 {
- "city": "chennai",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "city": "coimbatore",
+ "detail": "52 show(s) at 4 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
- "movie": "Avengers Doomsday",
- "state": {},
- "status": "blocked",
- "theatre": "PVR Grand Mall Velachery"
+ "movie": "Avengers: Doomsday",
+ "state": {
+  "dates": {
+   "20261217": "BOOKABLE",
+   "20261218": "BOOKABLE",
+   "20261219": "BOOKABLE",
+   "20261220": "BOOKABLE",
+   "20261221": "NOT_OPEN",
+   "20261222": "NOT_OPEN",
+   "20261223": "NOT_OPEN"
+  },
+  "shows": {
+   "BWCB|57815|20261217|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "508.34",
+    "status": "0",
+    "time": "03:50 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57817|20261217|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "508.34",
+    "status": "0",
+    "time": "10:25 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57835|20261217|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "508.34",
+    "status": "0",
+    "time": "12:15 AM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57843|20261217|ECONOMY": {
+    "attr": "4K DOLBY ATMOS",
+    "cat": "ECONOMY",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "3",
+    "time": "12:55 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57843|20261217|ELITE": {
+    "attr": "4K DOLBY ATMOS",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "12:55 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57844|20261217|ECONOMY": {
+    "attr": "4K DOLBY ATMOS",
+    "cat": "ECONOMY",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "3",
+    "time": "11:00 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57844|20261217|ELITE": {
+    "attr": "4K DOLBY ATMOS",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "11:00 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57846|20261217|ECONOMY": {
+    "attr": "4K DOLBY ATMOS",
+    "cat": "ECONOMY",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "3",
+    "time": "07:05 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57846|20261217|ELITE": {
+    "attr": "4K DOLBY ATMOS",
+    "cat": "ELITE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "07:05 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57851|20261218|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "3",
+    "time": "03:50 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57853|20261218|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "3",
+    "time": "10:25 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57879|20261219|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "3",
+    "time": "03:50 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57881|20261219|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "3",
+    "time": "10:25 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57905|20261220|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "3",
+    "time": "03:50 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57907|20261220|ELITE": {
+    "attr": "GOLD",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "3",
+    "time": "10:25 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "CCCB|21532|20261217|GOLD": {
+    "attr": "",
+    "cat": "GOLD",
+    "date": "20261217",
+    "price": "190.00",
+    "status": "0",
+    "time": "06:20 AM",
+    "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
+   },
+   "CCCB|21532|20261217|PLATINUM": {
+    "attr": "",
+    "cat": "PLATINUM",
+    "date": "20261217",
+    "price": "190.00",
+    "status": "3",
+    "time": "06:20 AM",
+    "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
+   },
+   "CCCB|21533|20261217|GOLD": {
+    "attr": "",
+    "cat": "GOLD",
+    "date": "20261217",
+    "price": "190.00",
+    "status": "0",
+    "time": "09:50 AM",
+    "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
+   },
+   "CCCB|21533|20261217|PLATINUM": {
+    "attr": "",
+    "cat": "PLATINUM",
+    "date": "20261217",
+    "price": "190.00",
+    "status": "3",
+    "time": "09:50 AM",
+    "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
+   },
+   "CCCB|21539|20261217|GOLD": {
+    "attr": "",
+    "cat": "GOLD",
+    "date": "20261217",
+    "price": "190.00",
+    "status": "0",
+    "time": "11:50 PM",
+    "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
+   },
+   "CCCB|21539|20261217|PLATINUM": {
+    "attr": "",
+    "cat": "PLATINUM",
+    "date": "20261217",
+    "price": "190.00",
+    "status": "3",
+    "time": "11:50 PM",
+    "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
+   },
+   "CCCB|21552|20261217|GOLD": {
+    "attr": "",
+    "cat": "GOLD",
+    "date": "20261217",
+    "price": "190.00",
+    "status": "0",
+    "time": "12:07 AM",
+    "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
+   },
+   "CCCB|21552|20261217|PLATINUM": {
+    "attr": "",
+    "cat": "PLATINUM",
+    "date": "20261217",
+    "price": "190.00",
+    "status": "3",
+    "time": "12:07 AM",
+    "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
+   },
+   "KGCM|123341|20261217|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123341|20261217|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "1",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123341|20261217|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "0",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123342|20261217|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123342|20261217|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "1",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123342|20261217|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "0",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123347|20261218|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261218",
+    "price": "61.74",
+    "status": "0",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123347|20261218|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "1",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123347|20261218|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "0",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123348|20261218|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261218",
+    "price": "61.74",
+    "status": "0",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123348|20261218|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "1",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123348|20261218|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "0",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123355|20261219|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261219",
+    "price": "61.74",
+    "status": "0",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123355|20261219|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "1",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123355|20261219|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "0",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123356|20261219|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261219",
+    "price": "61.74",
+    "status": "0",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123356|20261219|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "1",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123356|20261219|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "0",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123362|20261220|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261220",
+    "price": "61.74",
+    "status": "0",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123362|20261220|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "1",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123362|20261220|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "0",
+    "time": "01:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123363|20261220|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261220",
+    "price": "61.74",
+    "status": "0",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123363|20261220|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "1",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123363|20261220|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "0",
+    "time": "08:00 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123600|20261217|BUDGET": {
+    "attr": "DOLBY ATMOS",
+    "cat": "BUDGET",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123600|20261217|COMFORT XL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "COMFORT XL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123600|20261217|LOUNGE+UPGRADE": {
+    "attr": "DOLBY ATMOS",
+    "cat": "LOUNGE+UPGRADE",
+    "date": "20261217",
+    "price": "410.98",
+    "status": "1",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123600|20261217|PREMIUM": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUM",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "2",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123600|20261217|PREMIUMXL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUMXL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "2",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123600|20261217|XLSLIDER": {
+    "attr": "DOLBY ATMOS",
+    "cat": "XLSLIDER",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "1",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123601|20261217|BUDGET": {
+    "attr": "DOLBY ATMOS",
+    "cat": "BUDGET",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "01:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123601|20261217|COMFORT XL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "COMFORT XL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "01:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123601|20261217|LOUNGE+UPGRADE": {
+    "attr": "DOLBY ATMOS",
+    "cat": "LOUNGE+UPGRADE",
+    "date": "20261217",
+    "price": "410.98",
+    "status": "1",
+    "time": "01:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123601|20261217|PREMIUM": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUM",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "01:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123601|20261217|PREMIUMXL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUMXL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "01:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123601|20261217|XLSLIDER": {
+    "attr": "DOLBY ATMOS",
+    "cat": "XLSLIDER",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "1",
+    "time": "01:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123602|20261217|BUDGET": {
+    "attr": "DOLBY ATMOS",
+    "cat": "BUDGET",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "04:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123602|20261217|COMFORT XL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "COMFORT XL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "04:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123602|20261217|LOUNGE+UPGRADE": {
+    "attr": "DOLBY ATMOS",
+    "cat": "LOUNGE+UPGRADE",
+    "date": "20261217",
+    "price": "410.98",
+    "status": "1",
+    "time": "04:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123602|20261217|PREMIUM": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUM",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "04:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123602|20261217|PREMIUMXL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUMXL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "04:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123602|20261217|XLSLIDER": {
+    "attr": "DOLBY ATMOS",
+    "cat": "XLSLIDER",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "2",
+    "time": "04:15 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123603|20261217|BUDGET": {
+    "attr": "DOLBY ATMOS",
+    "cat": "BUDGET",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "07:25 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123603|20261217|COMFORT XL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "COMFORT XL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "07:25 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123603|20261217|LOUNGE+UPGRADE": {
+    "attr": "DOLBY ATMOS",
+    "cat": "LOUNGE+UPGRADE",
+    "date": "20261217",
+    "price": "410.98",
+    "status": "1",
+    "time": "07:25 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123603|20261217|PREMIUM": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUM",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "2",
+    "time": "07:25 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123603|20261217|PREMIUMXL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUMXL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "2",
+    "time": "07:25 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123603|20261217|XLSLIDER": {
+    "attr": "DOLBY ATMOS",
+    "cat": "XLSLIDER",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "1",
+    "time": "07:25 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123604|20261217|BUDGET": {
+    "attr": "DOLBY ATMOS",
+    "cat": "BUDGET",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "10:40 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123604|20261217|COMFORT XL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "COMFORT XL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:40 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123604|20261217|LOUNGE+UPGRADE": {
+    "attr": "DOLBY ATMOS",
+    "cat": "LOUNGE+UPGRADE",
+    "date": "20261217",
+    "price": "410.98",
+    "status": "1",
+    "time": "10:40 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123604|20261217|PREMIUM": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUM",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:40 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123604|20261217|PREMIUMXL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUMXL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:40 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123604|20261217|XLSLIDER": {
+    "attr": "DOLBY ATMOS",
+    "cat": "XLSLIDER",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "2",
+    "time": "10:40 PM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123606|20261217|BUDGET": {
+    "attr": "PALLAVI",
+    "cat": "BUDGET",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "09:55 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123606|20261217|PREMIUMXL": {
+    "attr": "PALLAVI",
+    "cat": "PREMIUMXL",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "2",
+    "time": "09:55 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123606|20261217|XLSLIDER": {
+    "attr": "PALLAVI",
+    "cat": "XLSLIDER",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "0",
+    "time": "09:55 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123609|20261218|BUDGET": {
+    "attr": "DOLBY ATMOS",
+    "cat": "BUDGET",
+    "date": "20261218",
+    "price": "61.74",
+    "status": "0",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123609|20261218|COMFORT XL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "COMFORT XL",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123609|20261218|LOUNGE+UPGRADE": {
+    "attr": "DOLBY ATMOS",
+    "cat": "LOUNGE+UPGRADE",
+    "date": "20261218",
+    "price": "410.98",
+    "status": "2",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123609|20261218|PREMIUM": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUM",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123609|20261218|PREMIUMXL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUMXL",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123609|20261218|XLSLIDER": {
+    "attr": "DOLBY ATMOS",
+    "cat": "XLSLIDER",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123637|20261219|BUDGET": {
+    "attr": "DOLBY ATMOS",
+    "cat": "BUDGET",
+    "date": "20261219",
+    "price": "61.74",
+    "status": "1",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123637|20261219|COMFORT XL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "COMFORT XL",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123637|20261219|LOUNGE+UPGRADE": {
+    "attr": "DOLBY ATMOS",
+    "cat": "LOUNGE+UPGRADE",
+    "date": "20261219",
+    "price": "410.98",
+    "status": "2",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123637|20261219|PREMIUM": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUM",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123637|20261219|PREMIUMXL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUMXL",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123637|20261219|XLSLIDER": {
+    "attr": "DOLBY ATMOS",
+    "cat": "XLSLIDER",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123640|20261220|BUDGET": {
+    "attr": "DOLBY ATMOS",
+    "cat": "BUDGET",
+    "date": "20261220",
+    "price": "61.74",
+    "status": "2",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123640|20261220|COMFORT XL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "COMFORT XL",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123640|20261220|LOUNGE+UPGRADE": {
+    "attr": "DOLBY ATMOS",
+    "cat": "LOUNGE+UPGRADE",
+    "date": "20261220",
+    "price": "410.98",
+    "status": "2",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123640|20261220|PREMIUM": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUM",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123640|20261220|PREMIUMXL": {
+    "attr": "DOLBY ATMOS",
+    "cat": "PREMIUMXL",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGCM|123640|20261220|XLSLIDER": {
+    "attr": "DOLBY ATMOS",
+    "cat": "XLSLIDER",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:00 AM",
+    "venue": "KG Cinemas: Coimbatore"
+   },
+   "KGNR|1722|20261217|EXECUTIVE": {
+    "attr": "SCREEN 3",
+    "cat": "EXECUTIVE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "0",
+    "time": "07:25 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1722|20261217|SPECIAL": {
+    "attr": "SCREEN 3",
+    "cat": "SPECIAL",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "07:25 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1724|20261217|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "1",
+    "time": "08:15 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1724|20261217|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "08:15 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1725|20261217|EXECUTIVE": {
+    "attr": "SCREEN 3",
+    "cat": "EXECUTIVE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "1",
+    "time": "11:00 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1725|20261217|SPECIAL": {
+    "attr": "SCREEN 3",
+    "cat": "SPECIAL",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "11:00 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1727|20261217|EXECUTIVE": {
+    "attr": "SCREEN 3",
+    "cat": "EXECUTIVE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "0",
+    "time": "06:15 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1727|20261217|SPECIAL": {
+    "attr": "SCREEN 3",
+    "cat": "SPECIAL",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "0",
+    "time": "06:15 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1729|20261217|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "11:50 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1729|20261217|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "3",
+    "time": "11:50 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1732|20261217|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "10:20 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1732|20261217|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "3",
+    "time": "10:20 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1733|20261217|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261217",
+    "price": "210.98",
+    "status": "3",
+    "time": "03:25 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1733|20261217|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261217",
+    "price": "61.74",
+    "status": "3",
+    "time": "03:25 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1743|20261218|EXECUTIVE": {
+    "attr": "SCREEN 2",
+    "cat": "EXECUTIVE",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "3",
+    "time": "08:20 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1743|20261218|SPECIAL": {
+    "attr": "SCREEN 2",
+    "cat": "SPECIAL",
+    "date": "20261218",
+    "price": "61.74",
+    "status": "3",
+    "time": "08:20 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1745|20261218|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "3",
+    "time": "08:25 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1745|20261218|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261218",
+    "price": "61.74",
+    "status": "3",
+    "time": "08:25 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1746|20261218|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "3",
+    "time": "12:05 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1746|20261218|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261218",
+    "price": "61.74",
+    "status": "3",
+    "time": "12:05 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1747|20261218|EXECUTIVE": {
+    "attr": "SCREEN 2",
+    "cat": "EXECUTIVE",
+    "date": "20261218",
+    "price": "210.98",
+    "status": "3",
+    "time": "03:30 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1747|20261218|SPECIAL": {
+    "attr": "SCREEN 2",
+    "cat": "SPECIAL",
+    "date": "20261218",
+    "price": "61.74",
+    "status": "3",
+    "time": "03:30 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1750|20261219|EXECUTIVE": {
+    "attr": "SCREEN 2",
+    "cat": "EXECUTIVE",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "3",
+    "time": "08:20 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1750|20261219|SPECIAL": {
+    "attr": "SCREEN 2",
+    "cat": "SPECIAL",
+    "date": "20261219",
+    "price": "61.74",
+    "status": "3",
+    "time": "08:20 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1752|20261219|EXECUTIVE": {
+    "attr": "SCREEN 2",
+    "cat": "EXECUTIVE",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "3",
+    "time": "03:30 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1752|20261219|SPECIAL": {
+    "attr": "SCREEN 2",
+    "cat": "SPECIAL",
+    "date": "20261219",
+    "price": "61.74",
+    "status": "3",
+    "time": "03:30 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1760|20261219|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "3",
+    "time": "08:25 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1760|20261219|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261219",
+    "price": "61.74",
+    "status": "3",
+    "time": "08:25 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1761|20261219|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261219",
+    "price": "210.98",
+    "status": "3",
+    "time": "12:05 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1761|20261219|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261219",
+    "price": "61.74",
+    "status": "3",
+    "time": "12:05 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1765|20261220|EXECUTIVE": {
+    "attr": "SCREEN 2",
+    "cat": "EXECUTIVE",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "08:20 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1765|20261220|SPECIAL": {
+    "attr": "SCREEN 2",
+    "cat": "SPECIAL",
+    "date": "20261220",
+    "price": "61.74",
+    "status": "3",
+    "time": "08:20 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1767|20261220|EXECUTIVE": {
+    "attr": "SCREEN 2",
+    "cat": "EXECUTIVE",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "03:30 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1767|20261220|SPECIAL": {
+    "attr": "SCREEN 2",
+    "cat": "SPECIAL",
+    "date": "20261220",
+    "price": "61.74",
+    "status": "3",
+    "time": "03:30 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1775|20261220|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "08:25 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1775|20261220|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261220",
+    "price": "61.74",
+    "status": "3",
+    "time": "08:25 AM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1776|20261220|EXECUTIVE": {
+    "attr": "SCREEN 4",
+    "cat": "EXECUTIVE",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "12:05 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   },
+   "KGNR|1776|20261220|SPECIAL": {
+    "attr": "SCREEN 4",
+    "cat": "SPECIAL",
+    "date": "20261220",
+    "price": "61.74",
+    "status": "3",
+    "time": "12:05 PM",
+    "venue": "Karpagam Grandplex: Sundarapuram"
+   }
+  }
+ },
+ "status": "open",
+ "theatre": ""
 }
