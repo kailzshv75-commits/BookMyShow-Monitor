@@ -208,7 +208,7 @@
     "cat": "GOLD",
     "date": "20261217",
     "price": "190.00",
-    "status": "0",
+    "status": "3",
     "time": "12:07 AM",
     "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
    },
@@ -1018,7 +1018,7 @@
     "cat": "SPECIAL",
     "date": "20261217",
     "price": "61.74",
-    "status": "2",
+    "status": "3",
     "time": "03:25 PM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
