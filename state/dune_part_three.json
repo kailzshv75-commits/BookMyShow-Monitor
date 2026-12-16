@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "25 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
+ "detail": "18 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
  "event_code": "ET00526290",
  "movie": "Dune: Part Three",
  "state": {
@@ -15,24 +15,6 @@
    "20261223": "BOOKABLE"
   },
   "shows": {
-   "BWCB|56686|20261216|ELITE": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "ELITE",
-    "date": "20261216",
-    "price": "508.34",
-    "status": "0",
-    "time": "10:30 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56686|20261216|LOUNGER": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "LOUNGER",
-    "date": "20261216",
-    "price": "508.34",
-    "status": "1",
-    "time": "10:30 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
    "BWCB|56687|20261217|ELITE": {
     "attr": "IMAX Laser 12.1",
     "cat": "ELITE",
@@ -352,114 +334,6 @@
     "attr": "IMAX Laser 12.1",
     "cat": "LOUNGER",
     "date": "20261219",
-    "price": "508.34",
-    "status": "3",
-    "time": "11:15 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56705|20261220|ELITE": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "ELITE",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "1",
-    "time": "06:40 AM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56705|20261220|LOUNGER": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "LOUNGER",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "3",
-    "time": "06:40 AM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56706|20261220|ELITE": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "ELITE",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "1",
-    "time": "09:55 AM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56706|20261220|LOUNGER": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "LOUNGER",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "3",
-    "time": "09:55 AM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56707|20261220|ELITE": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "ELITE",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "1",
-    "time": "01:10 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56707|20261220|LOUNGER": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "LOUNGER",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "2",
-    "time": "01:10 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56708|20261220|ELITE": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "ELITE",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "1",
-    "time": "04:30 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56708|20261220|LOUNGER": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "LOUNGER",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "2",
-    "time": "04:30 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56709|20261220|ELITE": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "ELITE",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "1",
-    "time": "07:50 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56709|20261220|LOUNGER": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "LOUNGER",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "3",
-    "time": "07:50 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56710|20261220|ELITE": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "ELITE",
-    "date": "20261220",
-    "price": "508.34",
-    "status": "2",
-    "time": "11:15 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56710|20261220|LOUNGER": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "LOUNGER",
-    "date": "20261220",
     "price": "508.34",
     "status": "3",
     "time": "11:15 PM",
