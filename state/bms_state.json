@@ -217,7 +217,7 @@
     "cat": "PLATINUM",
     "date": "20261217",
     "price": "190.00",
-    "status": "1",
+    "status": "2",
     "time": "12:07 AM",
     "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
    },
@@ -847,7 +847,7 @@
     "cat": "BUDGET",
     "date": "20261220",
     "price": "61.74",
-    "status": "1",
+    "status": "2",
     "time": "10:00 AM",
     "venue": "KG Cinemas: Coimbatore"
    },
