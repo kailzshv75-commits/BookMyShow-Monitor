@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "38 show(s) at 4 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
+ "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -862,6 +862,6 @@
    }
   }
  },
- "status": "open",
+ "status": "blocked",
  "theatre": ""
 }
