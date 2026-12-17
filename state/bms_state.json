@@ -298,7 +298,7 @@
     "cat": "PREMIUMXL",
     "date": "20261220",
     "price": "210.98",
-    "status": "0",
+    "status": "1",
     "time": "01:00 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -325,7 +325,7 @@
     "cat": "PREMIUMXL",
     "date": "20261220",
     "price": "210.98",
-    "status": "2",
+    "status": "1",
     "time": "08:00 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
