@@ -5,13 +5,13 @@
  "movie": "Avengers: Doomsday",
  "state": {
   "dates": {
-   "20261217": "BOOKABLE",
    "20261218": "BOOKABLE",
    "20261219": "BOOKABLE",
    "20261220": "BOOKABLE",
    "20261221": "BOOKABLE",
    "20261222": "BOOKABLE",
-   "20261223": "BOOKABLE"
+   "20261223": "BOOKABLE",
+   "20261224": "NOT_OPEN"
   },
   "shows": {
    "BWCB|56348|20261218|ELITE": {
