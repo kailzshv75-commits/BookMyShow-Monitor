@@ -415,7 +415,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "10:00 AM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -433,7 +433,7 @@
     "cat": "LOUNGE+UPGRADE",
     "date": "20261217",
     "price": "410.98",
-    "status": "1",
+    "status": "3",
     "time": "10:00 AM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -460,7 +460,7 @@
     "cat": "XLSLIDER",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "2",
     "time": "10:00 AM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -469,7 +469,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "01:15 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -487,7 +487,7 @@
     "cat": "LOUNGE+UPGRADE",
     "date": "20261217",
     "price": "410.98",
-    "status": "1",
+    "status": "3",
     "time": "01:15 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -514,7 +514,7 @@
     "cat": "XLSLIDER",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "2",
     "time": "01:15 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
