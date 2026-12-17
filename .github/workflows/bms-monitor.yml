@@ -46,23 +46,14 @@ jobs:
         env:
           BMS_MOVIE: ${{ vars.BMS_MOVIE }}
           BMS_CITY: ${{ vars.BMS_CITY }}
-          BMS_THEATRE: ${{ vars.BMS_THEATRE }}
+          BMS_THEATRE: Broadway Cinemas
+          BMS_PRIORITY_DATE: "20261224"
           BMS_DATES: ${{ vars.BMS_DATES }}
           BMS_TIME: ${{ vars.BMS_TIME }}
           BMS_REGION: ${{ vars.BMS_REGION }}
           BMS_NOTIFY_TEST: ${{ inputs.notify_test }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          NTFY_EMAIL_TOKEN: ${{ secrets.NTFY_EMAIL_TOKEN }}
-        run: uv run --no-dev bms-check --browser
-
-      - name: Check Dune Part Three
-        if: ${{ !cancelled() }}
-        env:
-          BMS_MOVIE: https://in.bookmyshow.com/movies/coimbatore/dune-part-three/ET00526290
-          BMS_CITY: coimbatore
-          BMS_STATE_FILE: state/dune_part_three.json
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_EMAIL_TOKEN: ${{ secrets.NTFY_EMAIL_TOKEN }}
         run: uv run --no-dev bms-check --browser
