@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "39 show(s) at 4 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -329,60 +329,6 @@
     "time": "08:00 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
-   "KGCM|123601|20261217|BUDGET": {
-    "attr": "DOLBY ATMOS",
-    "cat": "BUDGET",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "2",
-    "time": "01:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123601|20261217|COMFORT XL": {
-    "attr": "DOLBY ATMOS",
-    "cat": "COMFORT XL",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "3",
-    "time": "01:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123601|20261217|LOUNGE+UPGRADE": {
-    "attr": "DOLBY ATMOS",
-    "cat": "LOUNGE+UPGRADE",
-    "date": "20261217",
-    "price": "410.98",
-    "status": "1",
-    "time": "01:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123601|20261217|PREMIUM": {
-    "attr": "DOLBY ATMOS",
-    "cat": "PREMIUM",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "2",
-    "time": "01:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123601|20261217|PREMIUMXL": {
-    "attr": "DOLBY ATMOS",
-    "cat": "PREMIUMXL",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "2",
-    "time": "01:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123601|20261217|XLSLIDER": {
-    "attr": "DOLBY ATMOS",
-    "cat": "XLSLIDER",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "1",
-    "time": "01:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
    "KGCM|123602|20261217|BUDGET": {
     "attr": "DOLBY ATMOS",
     "cat": "BUDGET",
@@ -685,7 +631,7 @@
     "cat": "PREMIUM",
     "date": "20261220",
     "price": "210.98",
-    "status": "2",
+    "status": "3",
     "time": "10:00 AM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -979,6 +925,6 @@
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": ""
 }
