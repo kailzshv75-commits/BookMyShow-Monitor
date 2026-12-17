@@ -55,7 +55,7 @@
     "cat": "ELITE",
     "date": "20261218",
     "price": "508.34",
-    "status": "1",
+    "status": "0",
     "time": "08:10 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
@@ -145,7 +145,7 @@
     "cat": "ELITE",
     "date": "20261220",
     "price": "508.34",
-    "status": "0",
+    "status": "1",
     "time": "01:30 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
