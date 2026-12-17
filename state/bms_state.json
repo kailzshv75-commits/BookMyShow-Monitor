@@ -397,7 +397,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "3",
+    "status": "0",
     "time": "10:00 AM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -586,7 +586,7 @@
     "cat": "PREMIUM",
     "date": "20261217",
     "price": "210.98",
-    "status": "2",
+    "status": "1",
     "time": "07:25 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
