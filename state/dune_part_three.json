@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "28 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
+ "detail": "27 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
  "event_code": "ET00526290",
  "movie": "Dune: Part Three",
  "state": {
@@ -14,24 +14,6 @@
    "20261223": "BOOKABLE"
   },
   "shows": {
-   "BWCB|56688|20261217|ELITE": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "ELITE",
-    "date": "20261217",
-    "price": "508.34",
-    "status": "1",
-    "time": "09:55 AM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|56688|20261217|LOUNGER": {
-    "attr": "IMAX Laser 12.1",
-    "cat": "LOUNGER",
-    "date": "20261217",
-    "price": "508.34",
-    "status": "3",
-    "time": "09:55 AM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
    "BWCB|56689|20261217|ELITE": {
     "attr": "IMAX Laser 12.1",
     "cat": "ELITE",
