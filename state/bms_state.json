@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "41 show(s) at 4 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
+ "detail": "40 show(s) at 4 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -139,33 +139,6 @@
     "status": "2",
     "time": "11:50 PM",
     "venue": "Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore"
-   },
-   "KGCM|123341|20261217|BUDGET": {
-    "attr": "PALLAVI",
-    "cat": "BUDGET",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "2",
-    "time": "01:00 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123341|20261217|PREMIUMXL": {
-    "attr": "PALLAVI",
-    "cat": "PREMIUMXL",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "1",
-    "time": "01:00 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123341|20261217|XLSLIDER": {
-    "attr": "PALLAVI",
-    "cat": "XLSLIDER",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "2",
-    "time": "01:00 PM",
-    "venue": "KG Cinemas: Coimbatore"
    },
    "KGCM|123342|20261217|BUDGET": {
     "attr": "PALLAVI",
@@ -550,7 +523,7 @@
     "cat": "PREMIUM",
     "date": "20261217",
     "price": "210.98",
-    "status": "3",
+    "status": "2",
     "time": "10:40 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -712,7 +685,7 @@
     "cat": "PREMIUM",
     "date": "20261220",
     "price": "210.98",
-    "status": "3",
+    "status": "2",
     "time": "10:00 AM",
     "venue": "KG Cinemas: Coimbatore"
    },
