@@ -70,6 +70,16 @@ async def send_test_only(a: argparse.Namespace) -> int:
     return 0
 
 
+def start_minutes(value: str) -> int:
+    for fmt in ("%I:%M %p", "%H:%M", "%I:%M%p"):
+        try:
+            dt = datetime.strptime(value.strip().upper(), fmt)
+            return dt.hour * 60 + dt.minute
+        except ValueError:
+            continue
+    return 1440
+
+
 async def main_async(a: argparse.Namespace) -> int:
     if a.test_only:
         return await send_test_only(a)
@@ -126,19 +136,23 @@ async def main_async(a: argparse.Namespace) -> int:
             # City-wide date availability alone does not confirm a theatre listing.
             changes = [item for item in changes if item["kind"] != "date"]
         if priority and r.status == "open":
-            target = [s for s in r.shows if s["date_code"] == priority]
-            urgent = [item for item in changes if item["date"] == priority]
-            if target and (urgent or saved.get("priority_seen") != priority):
+            target = sorted((s for s in r.shows if s["date_code"] == priority
+                             and start_minutes(s["time"]) < 720), key=lambda s: start_minutes(s["time"]))
+            urgent = [item for item in changes if item["date"] == priority
+                      and start_minutes(item.get("time", "")) < 720]
+            if target and (urgent or saved.get("priority_seen") != priority + "-AM"):
                 day = datetime.strptime(priority, "%Y%m%d").strftime("%d %b")
                 settings["ntfy_priority"] = 5
                 lines = [f"{day} · {a.theatre or ref.city}"]
                 for show in target:
                     seats = ", ".join(f"{cat['name']} {cat['label']}" for cat in show["categories"])
+                    if start_minutes(show["time"]) > 585:
+                        seats += " (tight or overlaps 1:10 PM)"
                     lines.append(f"{show['time']} {show['screen_attr']} · {seats}")
-                await send(f"🚨 {day} · {movie} · {a.theatre}", "\n".join(lines), r.booking_url)
+                await send(f"🚨 {day} MORNING · {movie} · {a.theatre}", "\n".join(lines), r.booking_url)
                 if alerts:
-                    saved_priority = priority
-            changes = [item for item in changes if item["date"] != priority]
+                    saved_priority = priority + "-AM"
+            changes = [item for item in changes if item not in urgent]
             settings["ntfy_priority"] = 3
             if target:
                 first_open = False
