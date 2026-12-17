@@ -75,7 +75,7 @@ async def ntfy(title: str, body: str, url: str = "", settings: dict[str, str] | 
         return False, "ntfy not configured"
     server = (s.get("ntfy_server") or "https://ntfy.sh").rstrip("/")
     # JSON publishing keeps emoji/Unicode intact (HTTP headers must be ASCII)
-    msg: dict[str, Any] = {"topic": topic, "title": title, "message": body, "priority": 5, "tags": ["tickets"]}
+    msg: dict[str, Any] = {"topic": topic, "title": title, "message": body, "priority": int(s.get("ntfy_priority", 5)), "tags": ["tickets"]}
     if url:
         msg["click"] = url
         msg["actions"] = [{"action": "view", "label": "Book now", "url": url}]
