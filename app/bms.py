@@ -12,6 +12,7 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
+import os
 import random
 import re
 from dataclasses import dataclass, field
@@ -221,6 +222,10 @@ async def check(bms: Bms, *, event_code: str, city: str, slug: str = "", theatre
     wanted = {d.strip() for d in dates.split(",") if d.strip()}
     todo = [c.date_code for c in chips if c.status == "BOOKABLE" and c.date_code not in fetched_dates
             and (not wanted or c.date_code in wanted)]
+    priority_date = os.getenv("BMS_PRIORITY_DATE")
+    if priority_date and priority_date in todo:
+        todo.remove(priority_date)
+        todo.insert(0, priority_date)
     for dc in todo[: max(0, max_dates - 1)]:
         try:
             more = await bms.showtimes(event_code, dc, city, slug=slug, region=region,
