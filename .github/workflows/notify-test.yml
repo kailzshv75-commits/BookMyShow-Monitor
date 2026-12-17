@@ -2,6 +2,11 @@ name: Test notifications
 
 on:
   workflow_dispatch:   # Actions → Test notifications → Run workflow
+    inputs:
+      morning_demo:
+        description: 'Simulate a 24 Dec morning show (test alert only)'
+        type: boolean
+        default: false
 
 jobs:
   test:
@@ -22,4 +27,42 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_EMAIL_TOKEN: ${{ secrets.NTFY_EMAIL_TOKEN }}
-        run: uv run --no-dev bms-check --test-only
+          DEMO: ${{ inputs.morning_demo }}
+        run: |
+          if [ "$DEMO" != true ]; then
+            uv run --no-dev bms-check --test-only
+            exit 0
+          fi
+          uv run --no-dev python - <<'PY'
+          import os, sys, tempfile, json
+          from types import SimpleNamespace
+          from app import cli
+          os.environ['BMS_PRIORITY_DATE'] = '20261224'
+          os.environ.pop('GITHUB_STEP_SUMMARY', None)
+          os.environ.pop('NTFY_EMAIL_TOKEN', None)
+          os.environ.pop('TELEGRAM_BOT_TOKEN', None)
+          original = cli.notify.ntfy
+          sent = []
+          async def demo(title, body, url, settings):
+              assert 'MORNING' in title and settings['ntfy_priority'] == 5
+              assert '09:30 AM' in body and '03:25 PM' not in body
+              result = await original('TEST ONLY - 24 Dec MORNING - Doomsday',
+                  'SIMULATION ONLY. No booking confirmed.\n' + body, '', settings)
+              sent.append(result[0])
+              return result
+          async def simulated(*args, **kwargs):
+              shows = [dict(venue_name='Broadway Cinemas', date_code='20261224', time=t,
+                            screen_attr='DEMO', categories=[dict(name='TEST', label='SIMULATED')])
+                       for t in ['09:30 AM', '03:25 PM']]
+              return SimpleNamespace(movie_name='Doomsday TEST', status='open', detail='demo',
+                                     shows=shows, state={'shows': {}}, booking_url='')
+          cli.bms_mod.check = simulated
+          cli.notify.ntfy = demo
+          with tempfile.TemporaryDirectory() as tmp:
+              sys.argv = ['bms-check', '--state', tmp + '/demo.json', '--theatre', 'Broadway Cinemas']
+              try:
+                  cli.main()
+              except SystemExit as exc:
+                  assert exc.code == 0 and sent == [True], 'Test alert failed'
+          print('PASS: morning only, priority 5, ntfy accepted')
+          PY
