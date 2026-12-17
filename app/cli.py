@@ -79,12 +79,13 @@ async def main_async(a: argparse.Namespace) -> int:
         return 2
     state_path = Path(a.state)
     saved = json.loads(state_path.read_text()) if state_path.exists() else {}
+    saved_priority = saved.get("priority_seen", "")
     old_state, old_status = saved.get("state", {}), saved.get("status", "pending")
 
     client = bms_mod.Bms()
     try:
         r = await bms_mod.check(client, event_code=ref.event_code, city=ref.city, slug=ref.slug, theatre=a.theatre,
-                                dates=a.dates, periods=a.time, region=a.region, max_dates=a.max_dates,
+                                dates=a.dates, periods=a.time, region=a.region, max_dates=max(a.max_dates, 10) if os.getenv("BMS_PRIORITY_DATE") else a.max_dates,
                                 browser_fallback=a.browser, headless=True)
     finally:
         await client.aclose()
@@ -119,12 +120,34 @@ async def main_async(a: argparse.Namespace) -> int:
 
     if r.status in ("open", "not_open"):
         changes = parse.detect_change_items(old_state, r.state)
+        priority = os.getenv("BMS_PRIORITY_DATE", "")
         first_open = r.status == "open" and not old_state.get("shows")
+        if a.theatre:
+            # City-wide date availability alone does not confirm a theatre listing.
+            changes = [item for item in changes if item["kind"] != "date"]
+        if priority and r.status == "open":
+            target = [s for s in r.shows if s["date_code"] == priority]
+            urgent = [item for item in changes if item["date"] == priority]
+            if target and (urgent or saved.get("priority_seen") != priority):
+                day = datetime.strptime(priority, "%Y%m%d").strftime("%d %b")
+                settings["ntfy_priority"] = 5
+                lines = [f"{day} · {a.theatre or ref.city}"]
+                for show in target:
+                    seats = ", ".join(f"{cat['name']} {cat['label']}" for cat in show["categories"])
+                    lines.append(f"{show['time']} {show['screen_attr']} · {seats}")
+                await send(f"🚨 {day} · {movie} · {a.theatre}", "\n".join(lines), r.booking_url)
+                if alerts:
+                    saved_priority = priority
+            changes = [item for item in changes if item["date"] != priority]
+            settings["ntfy_priority"] = 3
+            if target:
+                first_open = False
         if first_open or (changes and r.status == "open"):
-            from .monitor import compose_alert  # reuse the dashboard's message format
+            from .monitor import compose_alert
             w = {"title": movie, "theatre": a.theatre, "city": ref.city}
             title, body_html, plain = compose_alert(w, r, changes, first_open)
             await send(title, plain, r.booking_url, body_html)
+        settings.pop("ntfy_priority", None)
         new_state = r.state
     else:
         new_state = old_state  # keep the last good state through blocks/errors
@@ -139,6 +162,8 @@ async def main_async(a: argparse.Namespace) -> int:
 
     record = {"movie": movie, "event_code": ref.event_code, "city": ref.city, "theatre": a.theatre,
               "status": r.status, "detail": r.detail, "state": new_state}
+    if saved_priority:
+        record["priority_seen"] = saved_priority
     if record != {k: saved.get(k) for k in record}:  # only touch the file when something changed
         state_path.parent.mkdir(parents=True, exist_ok=True)
         state_path.write_text(json.dumps(record, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
