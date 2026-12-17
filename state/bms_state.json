@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "38 show(s) at 5 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -14,15 +14,6 @@
    "20261223": "NOT_OPEN"
   },
   "shows": {
-   "BWCB|57815|20261217|ELITE": {
-    "attr": "GOLD",
-    "cat": "ELITE",
-    "date": "20261217",
-    "price": "508.34",
-    "status": "0",
-    "time": "03:50 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
    "BWCB|57817|20261217|ELITE": {
     "attr": "GOLD",
     "cat": "ELITE",
@@ -64,7 +55,7 @@
     "cat": "ELITE",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "0",
     "time": "07:05 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
@@ -154,7 +145,7 @@
     "cat": "NORMAL",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "04:45 PM",
     "venue": "Cinepolis: Fun Republic Mall, Coimbatore"
    },
@@ -163,7 +154,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "08:00 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -181,7 +172,7 @@
     "cat": "XLSLIDER",
     "date": "20261217",
     "price": "210.98",
-    "status": "0",
+    "status": "3",
     "time": "08:00 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -352,7 +343,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "04:15 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -370,7 +361,7 @@
     "cat": "LOUNGE+UPGRADE",
     "date": "20261217",
     "price": "410.98",
-    "status": "1",
+    "status": "3",
     "time": "04:15 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -397,7 +388,7 @@
     "cat": "XLSLIDER",
     "date": "20261217",
     "price": "210.98",
-    "status": "1",
+    "status": "2",
     "time": "04:15 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -406,7 +397,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "07:25 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -424,7 +415,7 @@
     "cat": "LOUNGE+UPGRADE",
     "date": "20261217",
     "price": "410.98",
-    "status": "0",
+    "status": "3",
     "time": "07:25 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -460,7 +451,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "3",
     "time": "10:40 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -707,24 +698,6 @@
     "time": "10:20 PM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
-   "KGNR|1733|20261217|EXECUTIVE": {
-    "attr": "SCREEN 4",
-    "cat": "EXECUTIVE",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "2",
-    "time": "03:25 PM",
-    "venue": "Karpagam Grandplex: Sundarapuram"
-   },
-   "KGNR|1733|20261217|SPECIAL": {
-    "attr": "SCREEN 4",
-    "cat": "SPECIAL",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "0",
-    "time": "03:25 PM",
-    "venue": "Karpagam Grandplex: Sundarapuram"
-   },
    "KGNR|1743|20261218|EXECUTIVE": {
     "attr": "SCREEN 2",
     "cat": "EXECUTIVE",
@@ -943,6 +916,6 @@
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": ""
 }
