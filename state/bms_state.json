@@ -1,7 +1,7 @@
 {
  "city": "coimbatore",
- "detail": "14 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
- "event_code": "ET00439706",
+ "detail": "34 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
+ "event_code": "ET00526287",
  "movie": "Avengers: Doomsday",
  "state": {
   "dates": {
@@ -14,139 +14,310 @@
    "20261223": "BOOKABLE"
   },
   "shows": {
-   "BWCB|57817|20261217|ELITE": {
-    "attr": "GOLD",
+   "BWCB|56347|20261217|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261217",
     "price": "508.34",
     "status": "0",
-    "time": "10:25 PM",
+    "time": "11:30 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|57844|20261217|ECONOMY": {
-    "attr": "4K DOLBY ATMOS",
-    "cat": "ECONOMY",
-    "date": "20261217",
-    "price": "61.74",
+   "BWCB|56348|20261218|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
     "status": "0",
-    "time": "11:00 PM",
+    "time": "07:00 AM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|57844|20261217|ELITE": {
-    "attr": "4K DOLBY ATMOS",
+   "BWCB|56349|20261218|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
-    "date": "20261217",
-    "price": "210.98",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "0",
+    "time": "10:10 AM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56350|20261218|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "0",
+    "time": "01:30 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56351|20261218|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "0",
+    "time": "04:50 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56352|20261218|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
+    "status": "0",
+    "time": "08:10 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56353|20261218|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261218",
+    "price": "508.34",
     "status": "1",
-    "time": "11:00 PM",
+    "time": "11:30 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|57851|20261218|ELITE": {
-    "attr": "GOLD",
-    "cat": "ELITE",
-    "date": "20261218",
-    "price": "508.34",
-    "status": "2",
-    "time": "03:50 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|57853|20261218|ELITE": {
-    "attr": "GOLD",
-    "cat": "ELITE",
-    "date": "20261218",
-    "price": "508.34",
-    "status": "2",
-    "time": "10:25 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
-   "BWCB|57879|20261219|ELITE": {
-    "attr": "GOLD",
+   "BWCB|56354|20261219|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261219",
     "price": "508.34",
-    "status": "2",
-    "time": "03:50 PM",
+    "status": "1",
+    "time": "07:00 AM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|57881|20261219|ELITE": {
-    "attr": "GOLD",
+   "BWCB|56355|20261219|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261219",
     "price": "508.34",
-    "status": "2",
-    "time": "10:25 PM",
+    "status": "1",
+    "time": "10:10 AM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|57905|20261220|ELITE": {
-    "attr": "GOLD",
+   "BWCB|56356|20261219|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "01:30 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56357|20261219|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "04:50 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56358|20261219|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "08:10 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56359|20261219|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261219",
+    "price": "508.34",
+    "status": "1",
+    "time": "11:30 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56360|20261220|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261220",
     "price": "508.34",
     "status": "1",
-    "time": "03:50 PM",
+    "time": "07:00 AM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|57907|20261220|ELITE": {
-    "attr": "GOLD",
+   "BWCB|56361|20261220|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261220",
     "price": "508.34",
-    "status": "3",
-    "time": "10:25 PM",
+    "status": "1",
+    "time": "10:10 AM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|57934|20261221|ELITE": {
-    "attr": "GOLD",
+   "BWCB|56362|20261220|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "0",
+    "time": "01:30 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56363|20261220|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "1",
+    "time": "04:50 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56364|20261220|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "1",
+    "time": "08:10 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|56365|20261220|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261220",
+    "price": "508.34",
+    "status": "2",
+    "time": "11:30 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57947|20261221|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261221",
-    "price": "508.34",
+    "price": "410.00",
     "status": "3",
-    "time": "03:25 PM",
+    "time": "09:40 AM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|57936|20261221|ELITE": {
-    "attr": "GOLD",
+   "BWCB|57948|20261221|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261221",
-    "price": "508.34",
+    "price": "410.00",
     "status": "3",
-    "time": "10:00 PM",
+    "time": "01:00 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|58001|20261222|ELITE": {
-    "attr": "GOLD",
+   "BWCB|57949|20261221|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261221",
+    "price": "410.00",
+    "status": "3",
+    "time": "04:20 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57950|20261221|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261221",
+    "price": "410.00",
+    "status": "2",
+    "time": "07:40 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|57951|20261221|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261221",
+    "price": "410.00",
+    "status": "3",
+    "time": "11:00 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58013|20261222|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261222",
-    "price": "508.34",
+    "price": "410.00",
     "status": "3",
-    "time": "03:25 PM",
+    "time": "09:40 AM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|58003|20261222|ELITE": {
-    "attr": "GOLD",
+   "BWCB|58014|20261222|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261222",
-    "price": "508.34",
+    "price": "410.00",
     "status": "3",
-    "time": "10:00 PM",
+    "time": "01:00 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|58035|20261223|ELITE": {
-    "attr": "GOLD",
+   "BWCB|58015|20261222|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
-    "date": "20261223",
-    "price": "508.34",
+    "date": "20261222",
+    "price": "410.00",
     "status": "3",
-    "time": "03:25 PM",
+    "time": "04:20 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
-   "BWCB|58037|20261223|ELITE": {
-    "attr": "GOLD",
+   "BWCB|58016|20261222|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261222",
+    "price": "410.00",
+    "status": "3",
+    "time": "07:40 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58017|20261222|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261222",
+    "price": "410.00",
+    "status": "3",
+    "time": "11:00 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58047|20261223|ELITE": {
+    "attr": "EPIQ",
     "cat": "ELITE",
     "date": "20261223",
-    "price": "508.34",
+    "price": "410.00",
     "status": "3",
-    "time": "10:00 PM",
+    "time": "09:40 AM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58048|20261223|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261223",
+    "price": "410.00",
+    "status": "3",
+    "time": "01:00 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58049|20261223|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261223",
+    "price": "410.00",
+    "status": "3",
+    "time": "04:20 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58050|20261223|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261223",
+    "price": "410.00",
+    "status": "3",
+    "time": "07:40 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58051|20261223|ELITE": {
+    "attr": "EPIQ",
+    "cat": "ELITE",
+    "date": "20261223",
+    "price": "410.00",
+    "status": "3",
+    "time": "11:00 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    }
   }
