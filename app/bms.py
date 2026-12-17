@@ -237,6 +237,9 @@ async def check(bms: Bms, *, event_code: str, city: str, slug: str = "", theatre
         await asyncio.sleep(random.uniform(0.8, 2.5))
 
     filtered = parse.filter_shows(shows, theatre, periods, dates)
+    if event_code == "ET00526287" and theatre.strip().casefold() == "broadway cinemas":
+        # Only Broadway's EPIQ auditorium for Doomsday Infinity Vision.
+        filtered = [s for s in filtered if "EPIQ" in (s.screen_attr or "").upper()]
     bookable = [c for c in chips if c.status == "BOOKABLE"]
     res = CheckResult(
         status="open" if filtered else "not_open", via=first.via, movie_name=info["name"], language=info["language"],
