@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "35 show(s) at 5 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
+ "detail": "36 show(s) at 5 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -162,6 +162,24 @@
     "attr": "",
     "cat": "EXECUTIVE",
     "date": "20261218",
+    "price": "61.74",
+    "status": "3",
+    "time": "04:10 PM",
+    "venue": "INOX: Prozone Mall, Coimbatore"
+   },
+   "INPT|117938|20261220|CLUB": {
+    "attr": "",
+    "cat": "CLUB",
+    "date": "20261220",
+    "price": "210.98",
+    "status": "3",
+    "time": "04:10 PM",
+    "venue": "INOX: Prozone Mall, Coimbatore"
+   },
+   "INPT|117938|20261220|EXECUTIVE": {
+    "attr": "",
+    "cat": "EXECUTIVE",
+    "date": "20261220",
     "price": "61.74",
     "status": "3",
     "time": "04:10 PM",
@@ -640,7 +658,7 @@
     "cat": "SPECIAL",
     "date": "20261217",
     "price": "61.74",
-    "status": "0",
+    "status": "1",
     "time": "10:20 PM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
