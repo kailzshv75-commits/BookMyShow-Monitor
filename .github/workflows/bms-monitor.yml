@@ -44,7 +44,7 @@ jobs:
 
       - name: Check BookMyShow
         env:
-          BMS_MOVIE: ${{ vars.BMS_MOVIE }}
+          BMS_MOVIE: https://in.bookmyshow.com/movies/coimbatore/avengers-doomsday-ms-infinity-vision-2d/buytickets/ET00526287
           BMS_CITY: ${{ vars.BMS_CITY }}
           BMS_THEATRE: Broadway Cinemas
           BMS_PRIORITY_DATE: "20261224"
