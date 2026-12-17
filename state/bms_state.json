@@ -649,7 +649,7 @@
     "cat": "XLSLIDER",
     "date": "20261220",
     "price": "210.98",
-    "status": "2",
+    "status": "1",
     "time": "10:00 AM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -685,7 +685,7 @@
     "cat": "SPECIAL",
     "date": "20261217",
     "price": "61.74",
-    "status": "2",
+    "status": "1",
     "time": "10:20 PM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
