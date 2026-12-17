@@ -45,15 +45,15 @@ jobs:
           sent = []
           async def demo(title, body, url, settings):
               assert 'MORNING' in title and settings['ntfy_priority'] == 5
-              assert '09:30 AM' in body and '03:25 PM' not in body
-              result = await original('TEST ONLY - 24 Dec MORNING - Doomsday',
+              assert 'EPIQ Infinity Vision' in body and '09:40 AM' in body and '03:25 PM' not in body
+              result = await original('TEST ONLY - Doomsday EPIQ - 24 Dec MORNING',
                   'SIMULATION ONLY. No booking confirmed.\n' + body, '', settings)
               sent.append(result[0])
               return result
           async def simulated(*args, **kwargs):
               shows = [dict(venue_name='Broadway Cinemas', date_code='20261224', time=t,
-                            screen_attr='DEMO', categories=[dict(name='TEST', label='SIMULATED')])
-                       for t in ['09:30 AM', '03:25 PM']]
+                            screen_attr='EPIQ Infinity Vision 2D', categories=[dict(name='TEST', label='SIMULATED')])
+                       for t in ['09:40 AM', '03:25 PM']]
               return SimpleNamespace(movie_name='Doomsday TEST', status='open', detail='demo',
                                      shows=shows, state={'shows': {}}, booking_url='')
           cli.bms_mod.check = simulated
