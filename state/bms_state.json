@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "39 show(s) at 5 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
+ "detail": "37 show(s) at 5 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -172,7 +172,7 @@
     "cat": "BUDGET",
     "date": "20261217",
     "price": "61.74",
-    "status": "2",
+    "status": "3",
     "time": "08:00 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -379,7 +379,7 @@
     "cat": "LOUNGE+UPGRADE",
     "date": "20261217",
     "price": "410.98",
-    "status": "1",
+    "status": "0",
     "time": "07:25 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
@@ -658,7 +658,7 @@
     "cat": "SPECIAL",
     "date": "20261217",
     "price": "61.74",
-    "status": "1",
+    "status": "0",
     "time": "10:20 PM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
@@ -734,24 +734,6 @@
     "time": "03:30 PM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
-   "KGNR|1750|20261219|EXECUTIVE": {
-    "attr": "SCREEN 2",
-    "cat": "EXECUTIVE",
-    "date": "20261219",
-    "price": "210.98",
-    "status": "3",
-    "time": "08:20 AM",
-    "venue": "Karpagam Grandplex: Sundarapuram"
-   },
-   "KGNR|1750|20261219|SPECIAL": {
-    "attr": "SCREEN 2",
-    "cat": "SPECIAL",
-    "date": "20261219",
-    "price": "61.74",
-    "status": "3",
-    "time": "08:20 AM",
-    "venue": "Karpagam Grandplex: Sundarapuram"
-   },
    "KGNR|1752|20261219|EXECUTIVE": {
     "attr": "SCREEN 2",
     "cat": "EXECUTIVE",
@@ -804,24 +786,6 @@
     "price": "61.74",
     "status": "3",
     "time": "12:05 PM",
-    "venue": "Karpagam Grandplex: Sundarapuram"
-   },
-   "KGNR|1765|20261220|EXECUTIVE": {
-    "attr": "SCREEN 2",
-    "cat": "EXECUTIVE",
-    "date": "20261220",
-    "price": "210.98",
-    "status": "3",
-    "time": "08:20 AM",
-    "venue": "Karpagam Grandplex: Sundarapuram"
-   },
-   "KGNR|1765|20261220|SPECIAL": {
-    "attr": "SCREEN 2",
-    "cat": "SPECIAL",
-    "date": "20261220",
-    "price": "61.74",
-    "status": "3",
-    "time": "08:20 AM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
    "KGNR|1767|20261220|EXECUTIVE": {
