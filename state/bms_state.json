@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "42 show(s) at 4 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -770,24 +770,6 @@
     "time": "06:15 PM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
-   "KGNR|1729|20261217|EXECUTIVE": {
-    "attr": "SCREEN 4",
-    "cat": "EXECUTIVE",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "2",
-    "time": "11:50 AM",
-    "venue": "Karpagam Grandplex: Sundarapuram"
-   },
-   "KGNR|1729|20261217|SPECIAL": {
-    "attr": "SCREEN 4",
-    "cat": "SPECIAL",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "1",
-    "time": "11:50 AM",
-    "venue": "Karpagam Grandplex: Sundarapuram"
-   },
    "KGNR|1732|20261217|EXECUTIVE": {
     "attr": "SCREEN 4",
     "cat": "EXECUTIVE",
@@ -811,7 +793,7 @@
     "cat": "EXECUTIVE",
     "date": "20261217",
     "price": "210.98",
-    "status": "3",
+    "status": "2",
     "time": "03:25 PM",
     "venue": "Karpagam Grandplex: Sundarapuram"
    },
@@ -1042,6 +1024,6 @@
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": ""
 }
