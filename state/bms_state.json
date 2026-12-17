@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "40 show(s) at 5 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
+ "detail": "39 show(s) at 5 venue(s): Cosmo Cinemas PEELAMEDU AC 4K RGB Laser:Coimbatore, Broadway Cinemas: Coimbatore, KG Cinemas: Coimbatore",
  "event_code": "ET00439706",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -354,60 +354,6 @@
     "price": "210.98",
     "status": "0",
     "time": "08:00 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123602|20261217|BUDGET": {
-    "attr": "DOLBY ATMOS",
-    "cat": "BUDGET",
-    "date": "20261217",
-    "price": "61.74",
-    "status": "3",
-    "time": "04:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123602|20261217|COMFORT XL": {
-    "attr": "DOLBY ATMOS",
-    "cat": "COMFORT XL",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "3",
-    "time": "04:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123602|20261217|LOUNGE+UPGRADE": {
-    "attr": "DOLBY ATMOS",
-    "cat": "LOUNGE+UPGRADE",
-    "date": "20261217",
-    "price": "410.98",
-    "status": "3",
-    "time": "04:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123602|20261217|PREMIUM": {
-    "attr": "DOLBY ATMOS",
-    "cat": "PREMIUM",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "2",
-    "time": "04:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123602|20261217|PREMIUMXL": {
-    "attr": "DOLBY ATMOS",
-    "cat": "PREMIUMXL",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "2",
-    "time": "04:15 PM",
-    "venue": "KG Cinemas: Coimbatore"
-   },
-   "KGCM|123602|20261217|XLSLIDER": {
-    "attr": "DOLBY ATMOS",
-    "cat": "XLSLIDER",
-    "date": "20261217",
-    "price": "210.98",
-    "status": "2",
-    "time": "04:15 PM",
     "venue": "KG Cinemas: Coimbatore"
    },
    "KGCM|123603|20261217|BUDGET": {
