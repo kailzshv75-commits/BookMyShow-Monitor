@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "28 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
  "event_code": "ET00526287",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -268,6 +268,6 @@
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": "Broadway Cinemas"
 }
