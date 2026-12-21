@@ -1,6 +1,6 @@
 {
  "city": "coimbatore",
- "detail": "11 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
+ "detail": "10 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
  "event_code": "ET00526287",
  "movie": "Avengers: Doomsday",
  "state": {
@@ -14,15 +14,6 @@
    "20261227": "NOT_OPEN"
   },
   "shows": {
-   "BWCB|57951|20261221|ELITE": {
-    "attr": "EPIQ SCREEN",
-    "cat": "ELITE",
-    "date": "20261221",
-    "price": "410.00",
-    "status": "2",
-    "time": "11:00 PM",
-    "venue": "Broadway Cinemas: Coimbatore"
-   },
    "BWCB|58013|20261222|ELITE": {
     "attr": "EPIQ SCREEN",
     "cat": "ELITE",
