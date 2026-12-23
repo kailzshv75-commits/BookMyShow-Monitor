@@ -1,17 +1,18 @@
 {
  "city": "coimbatore",
- "detail": "Cloudflare challenge: browser fetch HTTP 403 on 'Attention Required! | Cloudflare' (from GitHub's servers)",
+ "detail": "25 show(s) at 1 venue(s): Broadway Cinemas: Coimbatore",
  "event_code": "ET00526287",
  "movie": "Avengers: Doomsday",
+ "priority_seen": "20261224-AM",
  "state": {
   "dates": {
    "20261223": "BOOKABLE",
+   "20261224": "BOOKABLE",
    "20261225": "BOOKABLE",
    "20261226": "BOOKABLE",
    "20261227": "BOOKABLE",
    "20261228": "NOT_OPEN",
-   "20261229": "NOT_OPEN",
-   "20261230": "NOT_OPEN"
+   "20261229": "NOT_OPEN"
   },
   "shows": {
    "BWCB|58047|20261223|ELITE": {
@@ -56,6 +57,51 @@
     "date": "20261223",
     "price": "410.00",
     "status": "2",
+    "time": "11:00 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58109|20261224|ELITE": {
+    "attr": "EPIQ SCREEN",
+    "cat": "ELITE",
+    "date": "20261224",
+    "price": "508.34",
+    "status": "3",
+    "time": "09:40 AM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58110|20261224|ELITE": {
+    "attr": "EPIQ SCREEN",
+    "cat": "ELITE",
+    "date": "20261224",
+    "price": "508.34",
+    "status": "3",
+    "time": "01:00 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58111|20261224|ELITE": {
+    "attr": "EPIQ SCREEN",
+    "cat": "ELITE",
+    "date": "20261224",
+    "price": "508.34",
+    "status": "3",
+    "time": "04:20 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58112|20261224|ELITE": {
+    "attr": "EPIQ SCREEN",
+    "cat": "ELITE",
+    "date": "20261224",
+    "price": "508.34",
+    "status": "3",
+    "time": "07:40 PM",
+    "venue": "Broadway Cinemas: Coimbatore"
+   },
+   "BWCB|58113|20261224|ELITE": {
+    "attr": "EPIQ SCREEN",
+    "cat": "ELITE",
+    "date": "20261224",
+    "price": "508.34",
+    "status": "3",
     "time": "11:00 PM",
     "venue": "Broadway Cinemas: Coimbatore"
    },
@@ -196,6 +242,6 @@
    }
   }
  },
- "status": "blocked",
+ "status": "open",
  "theatre": "Broadway Cinemas"
 }
